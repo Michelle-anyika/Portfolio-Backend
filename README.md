@@ -34,8 +34,8 @@ Returns a message confirming the API is running.
 ### POST `/contact`
 Accepts user contact data and sends it as an email.
 
-**Request body example:**
-```json
+*Request body example:*
+json
 {
   "name": "John Doe",
   "email": "john@example.com",
